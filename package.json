@@ -1,0 +1,79 @@
+{
+  "name": "devcraft-themes",
+  "displayName": "DevCraft Themes",
+  "description": "A premium collection of 7 handcrafted VS Code themes — including dark, light, and frosted glass styles. Designed for developers who value aesthetics, readability, and long coding sessions.",
+  "version": "1.0.1",
+  "publisher": "prahladinala",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "vscode theme",
+    "dark theme",
+    "light theme",
+    "developer theme",
+    "syntax highlighting",
+    "minimal theme",
+    "glass theme",
+    "devcraft"
+  ],
+  "galleryBanner": {
+    "color": "#0a0a0f",
+    "theme": "dark"
+  },
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/prahladinala/devcraft-themes"
+  },
+  "homepage": "https://github.com/prahladinala/devcraft-themes#readme",
+  "bugs": {
+    "url": "https://github.com/prahladinala/devcraft-themes/issues"
+  },
+  "author": {
+    "name": "Prahlad Inala"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "DevCraft: Obsidian Ink",
+        "uiTheme": "vs-dark",
+        "path": "./themes/obsidian-ink.json"
+      },
+      {
+        "label": "DevCraft: Aurora Borealis",
+        "uiTheme": "vs-dark",
+        "path": "./themes/aurora-borealis.json"
+      },
+      {
+        "label": "DevCraft: Ember Forge",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ember-forge.json"
+      },
+      {
+        "label": "DevCraft: Glacier Light",
+        "uiTheme": "vs",
+        "path": "./themes/glacier-light.json"
+      },
+      {
+        "label": "DevCraft: Neon Katana",
+        "uiTheme": "vs-dark",
+        "path": "./themes/neon-katana.json"
+      },
+      {
+        "label": "DevCraft: Forest Monk",
+        "uiTheme": "vs-dark",
+        "path": "./themes/forest-monk.json"
+      },
+      {
+        "label": "DevCraft: Frosted Glass",
+        "uiTheme": "vs-dark",
+        "path": "./themes/frosted-glass.json"
+      }
+    ]
+  }
+}
