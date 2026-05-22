@@ -2,7 +2,7 @@
   "name": "devcraft-themes",
   "displayName": "DevCraft Themes",
   "description": "A premium collection of 7 handcrafted VS Code themes — including dark, light, and frosted glass styles. Designed for developers who value aesthetics, readability, and long coding sessions.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "publisher": "prahladinala",
   "license": "MIT",
   "engines": {
